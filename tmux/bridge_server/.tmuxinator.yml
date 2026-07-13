@@ -1,0 +1,8 @@
+root: ~/tcp_bridge
+name: bridge
+startup_window: send
+windows:
+  - send:
+      layout: tiled
+      panes:
+        - source install/setup.bash && ros2 launch laser_tcp_tunnel bridge_server.launch.py discover_all:=false tcp_port:=8000

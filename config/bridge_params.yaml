@@ -1,0 +1,4 @@
+tcp_bridge:
+  ros__parameters:
+    tcp_port: 5000
+    discover_all: true

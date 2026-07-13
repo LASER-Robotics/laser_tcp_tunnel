@@ -1,0 +1,8 @@
+root: ~/tcp_bridge
+name: bridge
+startup_window: send
+windows:
+  - receive:
+      layout: tiled
+      panes:
+        - source install/setup.bash && ros2 launch laser_tcp_tunnel bridge_receive.launch.py tcp_ip:="192.168.0.78"
