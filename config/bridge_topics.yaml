@@ -1,9 +1,7 @@
 tcp_bridge:
   ros__parameters:
     topic_names: 
-      - /uav1/fast_lio/odometry
-      - /uav1/fast_lio/odometry_high_freq
-      - /uav1/fast_lio/laser_map
-      - /tf
-      - /tf_static
+      - /uav1/control_manager/goto
+      - /uav1/control_manager/goto_relative
+      - /uav1/control_manager/trajectory_path
 
